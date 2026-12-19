@@ -2,7 +2,7 @@
 
 
 <P align="left">
-Data professional with 11 months of total experience, including 8 months as a Data Analyst and currently working as an MIS Executive, continuously developing skills in data analytics and business intelligence tools.
+Data professional with 1 year of total experience, including 8 months as a Data Analyst and currently working as an MIS Executive, continuously developing skills in data analytics and business intelligence tools.
 </P>
 
 
